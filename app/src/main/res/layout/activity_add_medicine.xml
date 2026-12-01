@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8F6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtFormTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ajouter un médicament 💊"
+            android:textColor="#16865B"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="25dp"/>
+
+        <EditText
+            android:id="@+id/etMedicineName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Nom du médicament"
+            android:inputType="text"
+            android:padding="12dp"
+            android:backgroundTint="#16865B"/>
+
+        <EditText
+            android:id="@+id/etDosage"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:hint="Dosage (ex: 500 mg)"
+            android:inputType="text"
+            android:padding="12dp"
+            android:backgroundTint="#16865B"/>
+
+        <EditText
+            android:id="@+id/etTime"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:hint="Heure (ex: 08:00)"
+            android:inputType="time"
+            android:padding="12dp"
+            android:backgroundTint="#16865B"/>
+
+        <EditText
+            android:id="@+id/etStartDate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:hint="Date de début (yyyy-MM-dd)"
+            android:inputType="date"
+            android:padding="12dp"
+            android:backgroundTint="#16865B"/>
+
+        <EditText
+            android:id="@+id/etEndDate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:hint="Date de fin (yyyy-MM-dd)"
+            android:inputType="date"
+            android:padding="12dp"
+            android:backgroundTint="#16865B"/>
+
+        <EditText
+            android:id="@+id/etFrequency"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:hint="Fréquence (ex: Chaque jour)"
+            android:inputType="text"
+            android:padding="12dp"
+            android:backgroundTint="#16865B"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveMedicine"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="25dp"
+            android:text="Enregistrer le médicament"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            app:backgroundTint="#16865B"
+            app:cornerRadius="14dp"/>
+
+    </LinearLayout>
+</ScrollView>
